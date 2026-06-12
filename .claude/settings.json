@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(mv /Users/macbook001/Documents/GitHub/portfolio2/.claude /tmp/portfolio2-claude-backup)",
+      "Bash(npx --yes create-next-app@latest /Users/macbook001/Documents/GitHub/portfolio2 --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --turbopack --use-npm --yes)",
+      "Bash(mv /tmp/portfolio2-claude-backup /Users/macbook001/Documents/GitHub/portfolio2/.claude)",
+      "Bash(curl -s -o /tmp/gb.json -w \"%{http_code}\\\\n\" \"https://reactbits.dev/r/GradualBlur-JS-CSS.json\")",
+      "Read(//tmp/**)",
+      "Bash(npx --yes shadcn@latest init --help)",
+      "Bash(npm run *)",
+      "Bash(curl --retry 30 --retry-delay 1 --retry-connrefused -s -o /tmp/home.html -w \"%{http_code}\" http://localhost:3000/)",
+      "Bash(echo \"started dev pid $!\")",
+      "Bash(npm install *)",
+      "Bash(node -e \"console.log\\('motion', require\\('motion/package.json'\\).version\\); console.log\\('lenis', require\\('lenis/package.json'\\).version\\)\")",
+      "Bash(node -e \"const m=require\\('motion'\\); console.log\\(['scroll','animate','spring'].map\\(k=>k+':'+\\(typeof m[k]\\)\\).join\\('  '\\)\\)\")",
+      "Bash(node -e \"const r=require\\('lenis/react'\\); console.log\\(Object.keys\\(r\\)\\)\")",
+      "Bash(node -e \"console.log\\(Object.keys\\(require\\('lenis/react'\\)\\)\\)\")",
+      "Bash(node -e \"console.log\\(require\\('lenis'\\).default ? 'has default' : 'no default'\\); \")",
+      "Bash(node -e \"let s='';process.stdin.on\\('data',d=>s+=d\\).on\\('end',\\(\\)=>{const p=JSON.parse\\(s\\);console.log\\('version',p.version\\);console.log\\('exports keys:',Object.keys\\(p.exports||{}\\)\\)}\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(echo \"dev pid $!\")",
+      "Bash(npx --yes shadcn@latest add @react-bits/TextPressure-JS-CSS -y)",
+      "Bash(npx --yes shadcn@latest add @react-bits/FlowingMenu-JS-CSS -y)",
+      "Bash(node -e \"const p=require\\('./package.json'\\); console.log\\('gsap:', \\(p.dependencies&&p.dependencies.gsap\\)||'MISSING'\\)\")",
+      "Bash(npx --yes shadcn@latest add @react-bits/GlassSurface-JS-CSS -y)",
+      "Bash(curl -s -o /tmp/h.html -w \"HTTP %{http_code}\\\\n\" \"http://localhost:3000/\")"
+    ]
+  }
+}
